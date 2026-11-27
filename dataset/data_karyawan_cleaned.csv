@@ -1,0 +1,124 @@
+﻿No ID,Nama Karyawan,Base,Tipe Karyawan,Mulai Bekerja,Agama,Jenis Kelamin,Tempat,Tanggal Lahir,KPI Performance,Divisi,Jabatan,Gaji,Jenis Kelamin (Detail),Usia,Pengali Gaji Bonus,Bonus Gaji
+N1707,Dewi Kartini,JAKARTA,Kontrak,2017-07-04,Kristen,F,JAKARTA PUSAT,1987-11-08,0.99,Marketing,Senior Staff,5000000,Perempuan,38,1,5000000
+N2498,Siti Rahayu,JAKARTA,Kontrak,2021-08-09,Islam,F,BANDUNG,1992-04-18,0.77,Marketing,Senior Staff,5000000,Perempuan,34,0,0
+E2513,Lina Puspitasari,JAKARTA,Karyawan Tetap,2021-08-16,Islam,F,BOGOR,1995-03-10,0.7,Marketing,Supervisor,7000000,Perempuan,31,0,0
+N1674,Ratna Kusuma,JAKARTA,Kontrak,2017-03-06,Islam,F,JAKARTA,1991-11-27,0.6,Finance,Staff,4000000,Perempuan,34,0,0
+E2640,Chicco Jerikho,JAKARTA,Karyawan Tetap,2022-06-06,Kristen,M,LAMPUNG,1996-05-11,0.7,Finance,General Manager,25000000,Laki-Laki,30,0,0
+N2016,Arifin Sutedjo,JAKARTA,Kontrak,2019-01-14,Islam,M,JAKARTA,1993-12-04,0.67,Finance,Staff,4000000,Laki-Laki,32,0,0
+E2054,Agus Suharto,JAKARTA,Karyawan Tetap,2019-04-22,Islam,M,PURBALINGGA,1994-09-23,0.63,Finance,Senior Manager,18000000,Laki-Laki,31,0,0
+E1881,Lita Damayanti,JAKARTA,Karyawan Tetap,2018-06-25,Islam,F,TANGERANG,1993-12-14,0.79,Finance,Staff,4000000,Perempuan,32,0,0
+E2161,Eko Pramono,JAKARTA,Karyawan Tetap,2019-12-02,Islam,M,JAKARTA,1994-04-04,0.94,Marketing,Senior Manager,18000000,Laki-Laki,32,2,36000000
+N2031,Lina Handayani,JAKARTA,Kontrak,2019-03-04,Islam,F,BANDUNG,1990-11-12,0.62,Production,Staff,4000000,Perempuan,35,0,0
+N1173,Chicco Kurniawan,JAKARTA,Kontrak,2014-06-02,Islam,M,JAKARTA,1990-03-18,0.69,Sales,Staff,4000000,Laki-Laki,36,0,0
+E1005,Yanto Setiawan,JAKARTA,Karyawan Tetap,2007-08-01,Islam,M,TASIKMALAYA,1979-03-02,0.84,Human Resources,Senior Staff,5000000,Laki-Laki,47,0,0
+E1063,Joko Nugroho,JAKARTA,Karyawan Tetap,2010-10-01,Islam,M,JAKARTA,1985-09-01,0.7,Finance,Supervisor,7000000,Laki-Laki,40,0,0
+E1974,Arianto Wibowo,MEDAN,Karyawan Tetap,2018-11-01,Islam,M,JAKARTA,1989-02-04,0.84,Finance,Senior Staff,5000000,Laki-Laki,37,0,0
+E0828,Erwin Gutawa,JAKARTA,Karyawan Tetap,2000-08-01,Islam,M,BATANG,1975-03-10,0.89,Production,General Manager,25000000,Laki-Laki,51,0,0
+E1054,Aliando Syarief,JAKARTA,Karyawan Tetap,2009-11-09,Islam,M,TANGERANG,1984-12-26,1.0,Finance,Senior Manager,18000000,Laki-Laki,41,2,36000000
+E1703,Tuti Rahmawati,JAKARTA,Karyawan Tetap,2017-06-14,Islam,F,KARANGANYAR,1984-07-23,0.85,Production,General Manager,25000000,Perempuan,41,0,0
+E2840,Eko Sutomo,JAKARTA,Karyawan Tetap,2022-12-05,Kristen,M,TOMOHON,1986-06-04,0.68,Marketing,Senior Manager,18000000,Laki-Laki,40,0,0
+E1861,Rina Kurniati,JAKARTA,Karyawan Tetap,2018-04-16,Islam,F,JAKARTA,1994-03-01,0.64,Human Resources,Junior Manager,12000000,Perempuan,32,0,0
+N1860,Arif Setiawan,JAKARTA,Kontrak,2018-04-16,Islam,M,JAKARTA,1994-03-01,0.81,Finance,Supervisor,7000000,Laki-Laki,32,0,0
+N0951,Choky Sitohang,JAKARTA,Kontrak,2006-07-24,Islam,M,BLITAR,1983-02-17,0.73,Production,Supervisor,7000000,Laki-Laki,43,0,0
+E2575,Retno Cahyani,JAKARTA,Karyawan Tetap,2022-01-10,Islam,F,PALEMBANG,1996-10-17,0.93,Marketing,Senior Staff,5000000,Perempuan,29,1,5000000
+N2619,Benyamin Sueb,JAKARTA,Kontrak,2022-05-10,Kristen,M,JAKARTA,1985-01-19,0.71,Marketing,General Manager,25000000,Laki-Laki,41,0,0
+E2321,Rudi Haryanto,MEDAN,Karyawan Tetap,2020-07-01,Islam,M,JAKARTA,1987-03-13,0.86,Production,General Manager,25000000,Laki-Laki,39,0,0
+E2620,Alvaro Maldini,JAKARTA,Karyawan Tetap,2022-05-09,Islam,M,KUNINGAN,1996-01-16,0.89,Production,Senior Staff,5000000,Laki-Laki,30,0,0
+E1690,Wati Sulistiani,JAKARTA,Karyawan Tetap,2017-05-15,Islam,F,JAKARTA,1993-03-24,0.98,Production,Supervisor,7000000,Perempuan,33,1,7000000
+E1064,Budi Santoso,JAKARTA,Karyawan Tetap,2010-10-01,Islam,M,INDRAMAYU,1984-12-03,0.97,Human Resources,Senior Manager,18000000,Laki-Laki,41,2,36000000
+E1065,Indah Wulandari,JAKARTA,Karyawan Tetap,2010-10-01,Islam,F,MEDAN,1979-06-02,0.87,Marketing,Supervisor,7000000,Perempuan,47,0,0
+E1841,Dodit Mulyanto,JAKARTA,Karyawan Tetap,2018-03-05,Islam,M,JAKARTA,1986-11-12,0.96,Production,Senior Staff,5000000,Laki-Laki,39,1,5000000
+E2867,Putri Sari,JAKARTA,Karyawan Tetap,2023-01-02,Islam,F,TASIKMALAYA,1996-08-24,0.85,Finance,Senior Staff,5000000,Perempuan,29,0,0
+N1720,Al Ghazali,JAKARTA,Kontrak,2017-07-17,Islam,M,TRENGGALEK,1988-08-15,0.74,Human Resources,General Manager,25000000,Laki-Laki,37,0,0
+E1880,Retno Sulistyowati,JAKARTA,Karyawan Tetap,2018-06-21,Islam,F,BANDUNG,1989-02-05,0.77,Finance,Senior Manager,18000000,Perempuan,37,0,0
+E1929,Alvin Adam,JAKARTA,Karyawan Tetap,2018-09-03,Islam,M,GROBOGAN,1995-02-10,0.62,Marketing,Staff,4000000,Laki-Laki,31,0,0
+E0911,Nita Permata,BANDUNG,Karyawan Tetap,2005-07-01,Islam,M,SIDOARJO,1980-09-05,0.91,Production,Supervisor,7000000,Laki-Laki,45,1,7000000
+E2170,Bertrand Antolin,JAKARTA,Karyawan Tetap,2019-12-09,Islam,M,JAKARTA,1996-03-30,0.61,Production,Supervisor,7000000,Laki-Laki,30,0,0
+E1111,Wulan Puspita,JAKARTA,Karyawan Tetap,2012-09-17,Islam,F,BANDUNG,1985-10-14,0.84,Production,Junior Manager,12000000,Perempuan,40,0,0
+E1081,Maya Wati,JAKARTA,Karyawan Tetap,2012-01-02,Islam,F,TAMAN SARI,1989-04-20,0.76,Marketing,Supervisor,7000000,Perempuan,37,0,0
+E2134,Aaron Ashab,JAKARTA,Karyawan Tetap,2019-10-10,Islam,M,PADANG,1990-07-07,0.89,Production,Staff,4000000,Laki-Laki,35,0,0
+N2584,Surya Permana,MALANG,Kontrak,2022-02-02,Islam,M,MALANG,1991-07-07,0.73,Human Resources,Supervisor,7000000,Laki-Laki,34,0,0
+N2583,Retno Purnomo,MALANG,Kontrak,2022-02-02,Islam,F,MALANG,1991-07-07,0.8,Marketing,Supervisor,7000000,Perempuan,34,0,0
+N1453,Joko Susanto,JAKARTA,Kontrak,2016-02-01,Islam,M,BANYUWANGI,1980-02-25,0.73,Human Resources,CEO,40000000,Laki-Laki,46,0,0
+E1491,Donny Alamsyah,JAKARTA,Karyawan Tetap,2016-02-10,Islam,M,JAKARTA,1989-03-16,0.84,Marketing,Staff,4000000,Laki-Laki,37,0,0
+E1490,Nia Fitriani,JAKARTA,Karyawan Tetap,2016-02-10,Islam,F,JAKARTA,1989-03-16,1.0,Finance,Senior Staff,5000000,Perempuan,37,1,5000000
+E2201,Astuti Hartati,JAKARTA,Karyawan Tetap,2020-01-20,Islam,F,BANDUNG,1992-08-21,0.86,Production,Senior Staff,5000000,Perempuan,33,0,0
+N1134,Rizal Prasetya,DENPASAR,Kontrak,2013-02-18,Islam,M,JEMBER,1986-04-10,0.76,Marketing,Supervisor,7000000,Laki-Laki,40,0,0
+N1068,Nita Wulandari,JAKARTA,Kontrak,2011-04-11,Islam,F,SRAGEN,1987-03-13,0.95,Human Resources,Supervisor,7000000,Perempuan,39,1,7000000
+E0896,Esa Sigit,JAKARTA,Karyawan Tetap,2004-05-10,Islam,M,JAKARTA,1975-08-09,0.73,Finance,Senior Staff,5000000,Laki-Laki,50,0,0
+E0931,Rika Sari,JAKARTA,Karyawan Tetap,2006-05-01,Islam,M,JAKARTA,1979-02-16,0.87,Finance,Staff,4000000,Laki-Laki,47,0,0
+E0813,Winda Pertiwi,JAKARTA,Karyawan Tetap,2000-06-01,Islam,F,JAKARTA,1971-11-01,0.71,Production,Senior Staff,5000000,Perempuan,54,0,0
+E3144,Agus Santoso,JAKARTA,Karyawan Tetap,2024-03-01,Islam,M,JAKARTA,1995-02-15,0.66,Finance,Supervisor,7000000,Laki-Laki,31,0,0
+E3143,Rudi Prasetya,JAKARTA,Karyawan Tetap,2024-03-01,Islam,M,JAKARTA,1995-02-15,0.88,Finance,Staff,4000000,Laki-Laki,31,0,0
+N2114,Dedy Santoso,JAKARTA,Kontrak,2019-09-02,Islam,M,CILACAP,1993-08-28,0.91,Marketing,Senior Staff,5000000,Laki-Laki,32,1,5000000
+E1885,Bagus Satria,MEDAN,Karyawan Tetap,2018-07-02,Islam,M,SUMATRA UTARA,1992-07-05,0.79,Production,Junior Manager,12000000,Laki-Laki,33,0,0
+E2898,Ahmad Hidayat,JAKARTA,Karyawan Tetap,2023-03-20,Islam,M,JAKARTA,1996-10-13,0.76,Production,Staff,4000000,Laki-Laki,29,0,0
+N1565,Sigit Saputra,JAKARTA,Kontrak,2016-08-01,Islam,M,JAKARTA,1978-10-31,0.71,Finance,General Manager,25000000,Laki-Laki,47,0,0
+N2378,Agus Nugroho,JAKARTA,Kontrak,2020-10-19,Islam,M,JOMBANG,1996-08-03,0.75,Human Resources,General Manager,25000000,Laki-Laki,29,0,0
+N1191,Joko Sutrisno,JAKARTA,Kontrak,2014-11-01,Islam,M,BOGOR,1985-11-26,0.81,Production,General Manager,25000000,Laki-Laki,40,0,0
+E1601,Iwan Prasetyo,JAKARTA,Karyawan Tetap,2016-12-01,Islam,M,GRESIK,1988-03-26,1.0,Finance,Senior Staff,5000000,Laki-Laki,38,1,5000000
+E3140,Dodi Nugraha,JAKARTA,Karyawan Tetap,2024-03-01,Islam,M,JAKARTA,1994-12-19,0.91,Marketing,Supervisor,7000000,Laki-Laki,31,1,7000000
+E3142,Rika Sari,JAKARTA,Karyawan Tetap,2024-03-01,Islam,F,JAKARTA,1994-12-19,0.62,Marketing,Senior Staff,5000000,Perempuan,31,0,0
+E1604,Dian Purnama,JAKARTA,Karyawan Tetap,2016-12-13,Islam,F,TUAL,1988-02-18,0.72,Marketing,Senior Staff,5000000,Perempuan,38,0,0
+E0892,Ernest Prakasa,JAKARTA,Karyawan Tetap,2004-03-11,Islam,M,JAKARTA,1976-11-03,0.77,Finance,Staff,4000000,Laki-Laki,49,0,0
+E1109,Yudi Susilo,JAKARTA,Karyawan Tetap,2012-09-10,Islam,M,KARANGANYAR,1990-04-21,0.65,Marketing,Senior Staff,5000000,Laki-Laki,36,0,0
+E2885,Retno Purnomo,JAKARTA,Karyawan Tetap,2023-02-01,Islam,M,INDRAMAYU,1986-07-10,0.78,Marketing,Junior Manager,12000000,Laki-Laki,39,0,0
+E1456,Rudi Hartono,JAKARTA,Karyawan Tetap,2016-02-01,Islam,M,TANGERANG,1971-10-30,0.71,Finance,Senior Staff,5000000,Laki-Laki,54,0,0
+E1393,Rani Kartika,JAKARTA,Karyawan Tetap,2016-02-01,Islam,F,TULUNGAGUNG,1986-01-08,0.63,Production,Senior Staff,5000000,Perempuan,40,0,0
+E2322,Hadi Nugroho,JAKARTA,Karyawan Tetap,2020-07-01,Islam,M,JAKARTA,1993-01-16,0.72,Human Resources,Senior Staff,5000000,Laki-Laki,33,0,0
+E0806,Rina Dewi,JAKARTA,Karyawan Tetap,2000-05-01,Islam,F,BANDUNG,1970-05-29,0.91,Marketing,Supervisor,7000000,Perempuan,56,1,7000000
+E1866,Agung Prasetyo,JAKARTA,Karyawan Tetap,2018-05-07,Islam,M,JAKARTA,1993-12-11,0.66,Production,Staff,4000000,Laki-Laki,32,0,0
+E2600,Sari Wulandari,JAKARTA,Karyawan Tetap,2022-03-21,Islam,F,DI YOGYAKARTA,1995-07-16,0.88,Finance,Staff,4000000,Perempuan,30,0,0
+E0956,Wahyu Prasetyo,JAKARTA,Karyawan Tetap,2006-08-01,Islam,M,BANDUNG,1979-09-03,0.96,Human Resources,Supervisor,7000000,Laki-Laki,46,1,7000000
+N2070,Bhisma Mulia,JAKARTA,Kontrak,2019-06-10,Islam,M,PURWOKERTO,1994-03-18,0.82,Procurement,Staff,4000000,Laki-Laki,32,0,0
+N2777,Mega Fitri,JAKARTA,Kontrak,2022-09-05,Islam,F,BOGOR,1997-08-29,0.68,Production,Staff,4000000,Perempuan,28,0,0
+E1718,Bambang Wijaya,JAKARTA,Karyawan Tetap,2017-07-17,Islam,M,JAKARTA,1993-10-07,0.83,Procurement,Staff,4000000,Laki-Laki,32,0,0
+E1719,Maya Lestari,JAKARTA,Karyawan Tetap,2017-07-17,Islam,F,JAKARTA,1993-10-07,0.66,Finance,Senior Staff,5000000,Perempuan,32,0,0
+E1994,Adi Nugroho,JAKARTA,Karyawan Tetap,2018-12-06,Islam,M,SEMARANG,1992-11-05,0.65,Procurement,Senior Staff,5000000,Laki-Laki,33,0,0
+N0795,Dolly Martin,JAKARTA,Kontrak,2000-03-13,Islam,M,TANJUNG KARANG,1977-03-06,0.63,Finance,Staff,4000000,Laki-Laki,49,0,0
+N1708,Wulan Indriani,JAKARTA,Kontrak,2017-07-03,Islam,F,JAKARTA,1987-12-01,0.8,Finance,Staff,4000000,Perempuan,38,0,0
+E2071,Rina Nurhayati,JAKARTA,Karyawan Tetap,2019-06-11,Islam,F,JAKARTA,1994-02-05,0.81,Marketing,Senior Staff,5000000,Perempuan,32,0,0
+E1049,Raina Aryani,JAKARTA,Karyawan Tetap,2008-10-20,Islam,F,JAKARTA,1985-08-28,0.74,Executive,Senior Staff,5000000,Perempuan,40,0,0
+E1227,Tari Anggraini,JAKARTA,Karyawan Tetap,2015-03-02,Islam,F,JAKARTA,1989-10-28,1.0,Human Resources,Staff,4000000,Perempuan,36,1,4000000
+E1138,Karen Riyanti,JAKARTA,Karyawan Tetap,2013-04-01,Islam,F,BANDUNG,1985-08-20,0.6,IT,Supervisor,7000000,Perempuan,40,0,0
+E0991,Titin Aryani,JAKARTA,Karyawan Tetap,2007-03-26,Islam,F,SITUBONDO,1983-07-15,0.67,Data,Supervisor,7000000,Perempuan,42,0,0
+E2585,Ilsa Utami,JAKARTA,Karyawan Tetap,2022-02-02,Islam,F,SALATIGA,1990-10-22,0.83,Sales,Senior Staff,5000000,Perempuan,35,0,0
+N2803,Jessica Hariyah,JAKARTA,Kontrak,2022-10-24,Islam,F,CILACAP,1998-09-20,0.61,Customer Service,Senior Staff,5000000,Perempuan,27,0,0
+E0948,Almira Hasanah,JAKARTA,Karyawan Tetap,2006-06-01,Islam,F,JAKARTA,1978-07-20,0.64,Executive,Supervisor,7000000,Perempuan,47,0,0
+E1863,Sari Astuti,JAKARTA,Karyawan Tetap,2018-04-26,Islam,F,JAKARTA,1986-05-30,0.87,Sales,Senior Staff,5000000,Perempuan,40,0,0
+E2819,Aurora Anggraini,JAKARTA,Karyawan Tetap,2022-11-21,Islam,F,TULUNGAGUNG,1989-10-07,1.0,Human Resources,Senior Staff,5000000,Perempuan,36,1,5000000
+N2549,Vivi Andriani,JAKARTA,Kontrak,2021-12-01,Islam,F,JAKARTA,1994-10-20,0.89,Sales,Staff,4000000,Perempuan,31,0,0
+N1991,Eka Nashiruddin,JAKARTA,Kontrak,2018-11-26,Islam,F,JAKARTA,1988-04-09,0.82,Procurement,Supervisor,7000000,Perempuan,38,0,0
+E2082,Adiarja Sirait,JAKARTA,Karyawan Tetap,2019-07-01,Islam,M,BANDUNG,1991-04-07,0.76,IT,Staff,4000000,Laki-Laki,35,0,0
+E1989,Sidiq Pranowo,JAKARTA,Karyawan Tetap,2018-11-12,Islam,M,BEKASI,1989-09-08,0.94,Data,Senior Staff,5000000,Laki-Laki,36,1,5000000
+E1987,Harsana Budiman,JAKARTA,Karyawan Tetap,2018-11-12,Islam,M,BEKASI,1989-09-08,0.76,Human Resources,Staff,4000000,Laki-Laki,36,0,0
+E2601,Galar Halim,JAKARTA,Karyawan Tetap,2022-03-21,Islam,M,JAKARTA,1994-03-06,0.9,IT,Staff,4000000,Laki-Laki,32,0,0
+N1579,Kardi Saptono,JAKARTA,Kontrak,2016-08-15,Islam,M,JAKARTA,1990-08-02,0.63,Data,Staff,4000000,Laki-Laki,35,0,0
+N0867,Sabar Situmorang,JAKARTA,Kontrak,2002-12-11,Islam,M,PALEMBANG,1979-12-28,0.7,Sales,Staff,4000000,Laki-Laki,46,0,0
+E2389,Dimaz Zulkarnain,JAKARTA,Karyawan Tetap,2020-12-07,Islam,M,JAKARTA,1992-06-10,0.62,Customer Service,Senior Staff,5000000,Laki-Laki,34,0,0
+E1175,Balapati Prasetya,BANDUNG,Karyawan Tetap,2014-06-02,Islam,M,BANDUNG,1975-10-16,0.67,IT,Supervisor,7000000,Laki-Laki,50,0,0
+N1378,Eja Widodo,JAKARTA,Kontrak,2016-01-11,Islam,M,BANDUNG,1993-05-30,0.6,Procurement,Staff,4000000,Laki-Laki,33,0,0
+E2890,Prabu Haryanto,JAKARTA,Karyawan Tetap,2023-02-20,Islam,M,PACITAN,1994-12-16,0.81,IT,Senior Staff,5000000,Laki-Laki,31,0,0
+E0967,Cayadi Putra,SURABAYA,Karyawan Tetap,2006-10-09,Islam,M,SURABAYA,1985-01-13,0.6,Data,Staff,4000000,Laki-Laki,41,0,0
+N1660,Gambira Pranowo,JAKARTA,Kontrak,2017-02-01,Islam,M,JAKARTA,1986-10-16,0.83,Human Resources,Staff,4000000,Laki-Laki,39,0,0
+E1806,Salman Wasita,JAKARTA,Karyawan Tetap,2017-12-18,Islam,M,JAKARTA,1990-06-19,0.84,IT,Junior Manager,12000000,Laki-Laki,36,0,0
+E1036,Wardaya Dongoran,BANDUNG,Karyawan Tetap,2008-07-28,Islam,M,JAKARTA,1984-11-30,0.66,Data,Junior Manager,12000000,Laki-Laki,41,0,0
+N2183,Kania Permata,JAKARTA,Kontrak,2020-01-13,Islam,F,TEGAL,1998-05-29,0.77,Sales,Supervisor,7000000,Perempuan,28,0,0
+N1723,Eva Yolanda,BANDUNG,Kontrak,2017-07-11,Islam,F,CIMAHI,1985-02-11,0.79,Procurement,Supervisor,7000000,Perempuan,41,0,0
+N1583,Amalia Yuniar,JAKARTA,Kontrak,2016-08-26,Islam,F,JAKARTA,1993-01-15,0.64,Human Resources,General Manager,25000000,Perempuan,33,0,0
+E1512,Ade Rahayu,JAKARTA,Karyawan Tetap,2016-04-15,Islam,F,MAKASAR,1990-03-28,0.85,Sales,Senior Manager,18000000,Perempuan,36,0,0
+E2536,Zizi Usada,JAKARTA,Karyawan Tetap,2021-11-01,Katolik,F,BEKASI,1994-11-08,0.87,Data,Senior Manager,18000000,Perempuan,31,0,0
+E1062,Gaduh Pratama,JAKARTA,Karyawan Tetap,2010-07-12,Islam,M,PADANG,1982-04-23,0.88,Account Manager,Senior Manager,18000000,Laki-Laki,44,0,0
+E1162,Laras Nuraini,JAKARTA,Karyawan Tetap,2014-04-21,Islam,F,JAKARTA,1992-03-10,0.8,Account Manager,Senior Manager,18000000,Perempuan,34,0,0
+E1182,Cinthia Gunawan,JAKARTA,Karyawan Tetap,2015-09-01,Katolik,F,TEBING TINGGI,1973-11-26,0.84,Account Manager,Supervisor,7000000,Perempuan,52,0,0
+E1922,Bagiya Sihombing,JAKARTA,Karyawan Tetap,2018-08-20,Islam,F,JAKARTA,1994-12-02,0.97,Account Manager,Supervisor,7000000,Perempuan,31,1,7000000
+E1735,Violet Mentari,SURABAYA,Karyawan Tetap,2017-08-14,Islam,F,BANYUWANGI,1990-09-07,0.78,Account Manager,Supervisor,7000000,Perempuan,35,0,0
+N2168,Paiman Firgantoro,JAKARTA,Kontrak,2019-12-09,Islam,M,JAKARTA,1988-12-09,0.87,Account Manager,General Manager,25000000,Laki-Laki,37,0,0
+E1016,Ophelia Mustofa,MEDAN,Karyawan Tetap,2008-01-02,Islam,M,MEDAN,1982-10-28,0.79,Account Manager,Senior Staff,5000000,Laki-Laki,43,0,0
+E2527,Darmanto Laksita,SURABAYA,Karyawan Tetap,2021-09-20,Islam,F,SURABAYA,1993-10-01,0.6,Account Manager,Supervisor,7000000,Perempuan,32,0,0
+E1900,Kenari Rajasa,JAKARTA,Karyawan Tetap,2018-08-01,Islam,F,PEKALONGAN,1987-01-22,0.74,Account Manager,Senior Staff,5000000,Perempuan,39,0,0
+E1909,Puti Nadine Prakasa,JAKARTA,Karyawan Tetap,2018-08-01,Islam,F,PEKALONGAN,1987-01-22,0.88,Account Manager,Staff,4000000,Perempuan,39,0,0
+N2857,Clara Prasetyo,JAKARTA,Kontrak,2022-12-21,Islam,F,BOGOR,2000-06-16,0.66,Account Manager,Senior Staff,5000000,Perempuan,26,0,0
+N2139,Nabila Prakasa,JAKARTA,Kontrak,2019-10-21,Islam,F,JAKARTA,1996-07-19,0.87,Account Manager,Senior Staff,5000000,Perempuan,29,0,0
+N1568,Sutan Tirtayasa Wasita,JAKARTA,Kontrak,2016-08-01,Islam,F,JAKARTA,1994-12-07,0.82,Account Manager,Staff,4000000,Perempuan,31,0,0
+N1713,Sari Winarno,JAKARTA,Kontrak,2017-07-10,Islam,F,JAKARTA,1986-02-24,0.61,Account Manager,Staff,4000000,Perempuan,40,0,0

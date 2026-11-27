@@ -1,0 +1,1118 @@
+{
+  "metadata": {
+    "source_file": "dataset\\Employee Management & Compensation Dataset.xlsx",
+    "reference_date_O1": "2025-12-31",
+    "raw_data_karyawan_rows_total_elements": 137,
+    "raw_populated_employee_rows": 123,
+    "raw_trailing_blank_rows": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "partial_blank_rows": [],
+    "master_position_rows": 123,
+    "master_position_trailing_blank_rows": [
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138
+    ],
+    "whitespace_issues": {},
+    "duplicate_no_id": 0,
+    "duplicate_nama": 2,
+    "cross_table_mismatches": {
+      "divisi_vs_master_position": 0,
+      "jabatan_vs_master_position": 0,
+      "gaji_vs_master_salary": 0,
+      "bonus_multiplier_vs_master_bonus": 0
+    },
+    "tenure_range_dates": [
+      "2000-03-13",
+      "2024-03-01"
+    ],
+    "birth_range_dates": [
+      "1970-05-29",
+      "2000-06-16"
+    ]
+  },
+  "unique_counts": {
+    "No ID": 123,
+    "Nama Karyawan": 121,
+    "Base": 6,
+    "Tipe Karyawan": 2,
+    "Mulai Bekerja": 103,
+    "Agama": 3,
+    "Jenis Kelamin": 2,
+    "Tempat": 45,
+    "Tanggal Lahir": 114,
+    "KPI Performance": 40,
+    "Divisi": 11,
+    "Jabatan": 7,
+    "Gaji": 7,
+    "Jenis Kelamin (Detail)": 2,
+    "Usia": 28,
+    "Pengali Gaji Bonus": 3,
+    "Bonus Gaji": 5
+  },
+  "categorical_distributions": {
+    "Agama": {
+      "Islam": 117,
+      "Kristen": 4,
+      "Katolik": 2
+    },
+    "Base": {
+      "JAKARTA": 109,
+      "MEDAN": 4,
+      "BANDUNG": 4,
+      "SURABAYA": 3,
+      "MALANG": 2,
+      "DENPASAR": 1
+    },
+    "Tipe_Karyawan": {
+      "Karyawan Tetap": 85,
+      "Kontrak": 38
+    },
+    "Divisi": {
+      "Finance": 24,
+      "Marketing": 21,
+      "Production": 20,
+      "Human Resources": 15,
+      "Account Manager": 14,
+      "Sales": 7,
+      "Procurement": 6,
+      "IT": 6,
+      "Data": 6,
+      "Executive": 2,
+      "Customer Service": 2
+    },
+    "Jabatan": {
+      "Senior Staff": 35,
+      "Staff": 32,
+      "Supervisor": 28,
+      "General Manager": 11,
+      "Senior Manager": 10,
+      "Junior Manager": 6,
+      "CEO": 1
+    },
+    "Jenis_Kelamin": {
+      "Laki-Laki": 67,
+      "Perempuan": 56
+    },
+    "Tempat_Top10": {
+      "JAKARTA": 50,
+      "BANDUNG": 11,
+      "BOGOR": 4,
+      "TANGERANG": 3,
+      "BEKASI": 3,
+      "TASIKMALAYA": 2,
+      "KARANGANYAR": 2,
+      "PALEMBANG": 2,
+      "INDRAMAYU": 2,
+      "MEDAN": 2
+    }
+  },
+  "kpis": {
+    "total_employees": 123,
+    "total_monthly_salary_idr": 1066000000,
+    "total_annual_base_salary_idr": 12792000000,
+    "total_bonus_idr": 201000000,
+    "total_payroll_plus_bonus_month_idr": 1267000000,
+    "avg_monthly_salary_idr": 8666666.67,
+    "median_monthly_salary_idr": 5000000.0,
+    "avg_kpi": 0.783,
+    "median_kpi": 0.79,
+    "poor_kpi_count_lt_70": 32,
+    "poor_kpi_pct": 26.02,
+    "eligible_bonus_count_gt_90": 19,
+    "eligible_bonus_pct": 15.45,
+    "tetap_jakarta_count": 75,
+    "retirement_2025_excel_round_count": 7,
+    "retirement_2025_exact_floor_count": 7
+  },
+  "descriptive_stats": {
+    "KPI Performance": {
+      "count": 123,
+      "mean": 0.783,
+      "std": 0.1142,
+      "min": 0.6,
+      "q1": 0.685,
+      "median": 0.79,
+      "q3": 0.87,
+      "max": 1.0,
+      "iqr": 0.185,
+      "iqr_lower": 0.4075,
+      "iqr_upper": 1.1475,
+      "outlier_count": 0,
+      "skewness": 0.1113
+    },
+    "Gaji": {
+      "count": 123,
+      "mean": 8666666.6667,
+      "std": 7070681.4042,
+      "min": 4000000.0,
+      "q1": 4000000.0,
+      "median": 5000000.0,
+      "q3": 7000000.0,
+      "max": 40000000.0,
+      "iqr": 3000000.0,
+      "iqr_lower": -500000.0,
+      "iqr_upper": 11500000.0,
+      "outlier_count": 28,
+      "skewness": 1.9314
+    },
+    "Bonus Gaji": {
+      "count": 123,
+      "mean": 1634146.3415,
+      "std": 5810206.2443,
+      "min": 0.0,
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 0.0,
+      "max": 36000000.0,
+      "iqr": 0.0,
+      "iqr_lower": 0.0,
+      "iqr_upper": 0.0,
+      "outlier_count": 19,
+      "skewness": 5.2125
+    },
+    "Total_Kompensasi_Dengan_Bonus": {
+      "count": 123,
+      "mean": 10300813.0081,
+      "std": 9809609.674,
+      "min": 4000000.0,
+      "q1": 4500000.0,
+      "median": 7000000.0,
+      "q3": 12000000.0,
+      "max": 54000000.0,
+      "iqr": 7500000.0,
+      "iqr_lower": -6750000.0,
+      "iqr_upper": 23250000.0,
+      "outlier_count": 15,
+      "skewness": 2.6702
+    },
+    "Usia": {
+      "count": 123,
+      "mean": 37.065,
+      "std": 6.4194,
+      "min": 26.0,
+      "q1": 32.0,
+      "median": 36.0,
+      "q3": 40.0,
+      "max": 56.0,
+      "iqr": 8.0,
+      "iqr_lower": 20.0,
+      "iqr_upper": 52.0,
+      "outlier_count": 3,
+      "skewness": 0.833
+    },
+    "Usia_Exact_2025": {
+      "count": 123,
+      "mean": 37.0983,
+      "std": 6.4179,
+      "min": 25.54,
+      "q1": 31.975,
+      "median": 36.18,
+      "q3": 40.335,
+      "max": 55.59,
+      "iqr": 8.36,
+      "iqr_lower": 19.435,
+      "iqr_upper": 52.875,
+      "outlier_count": 3,
+      "skewness": 0.8322
+    },
+    "Masa_Kerja_Tahun": {
+      "count": 123,
+      "mean": 9.4646,
+      "std": 5.8236,
+      "min": 1.83,
+      "q1": 5.725,
+      "median": 7.82,
+      "q3": 11.58,
+      "max": 25.8,
+      "iqr": 5.855,
+      "iqr_lower": -3.0575,
+      "iqr_upper": 20.3625,
+      "outlier_count": 8,
+      "skewness": 1.1251
+    }
+  },
+  "question_answers": {
+    "Q1_tetap_base_jakarta": 75,
+    "Q2_retirement_2025_excel_round": [
+      {
+        "No ID": "E0806",
+        "Nama Karyawan": "Rina Dewi",
+        "Divisi": "Marketing",
+        "Jabatan": "Supervisor",
+        "Base": "JAKARTA",
+        "Tanggal Lahir": "1970-05-29T00:00:00.000",
+        "Usia": 56,
+        "Usia_Exact_2025": 55.59,
+        "Usia_Floor_2025": 55,
+        "Gaji": 7000000,
+        "KPI Performance": 0.91
+      },
+      {
+        "No ID": "E1456",
+        "Nama Karyawan": "Rudi Hartono",
+        "Divisi": "Finance",
+        "Jabatan": "Senior Staff",
+        "Base": "JAKARTA",
+        "Tanggal Lahir": "1971-10-30T00:00:00.000",
+        "Usia": 54,
+        "Usia_Exact_2025": 54.17,
+        "Usia_Floor_2025": 54,
+        "Gaji": 5000000,
+        "KPI Performance": 0.71
+      },
+      {
+        "No ID": "E0813",
+        "Nama Karyawan": "Winda Pertiwi",
+        "Divisi": "Production",
+        "Jabatan": "Senior Staff",
+        "Base": "JAKARTA",
+        "Tanggal Lahir": "1971-11-01T00:00:00.000",
+        "Usia": 54,
+        "Usia_Exact_2025": 54.17,
+        "Usia_Floor_2025": 54,
+        "Gaji": 5000000,
+        "KPI Performance": 0.71
+      },
+      {
+        "No ID": "E1182",
+        "Nama Karyawan": "Cinthia Gunawan",
+        "Divisi": "Account Manager",
+        "Jabatan": "Supervisor",
+        "Base": "JAKARTA",
+        "Tanggal Lahir": "1973-11-26T00:00:00.000",
+        "Usia": 52,
+        "Usia_Exact_2025": 52.1,
+        "Usia_Floor_2025": 52,
+        "Gaji": 7000000,
+        "KPI Performance": 0.84
+      },
+      {
+        "No ID": "E0828",
+        "Nama Karyawan": "Erwin Gutawa",
+        "Divisi": "Production",
+        "Jabatan": "General Manager",
+        "Base": "JAKARTA",
+        "Tanggal Lahir": "1975-03-10T00:00:00.000",
+        "Usia": 51,
+        "Usia_Exact_2025": 50.81,
+        "Usia_Floor_2025": 50,
+        "Gaji": 25000000,
+        "KPI Performance": 0.89
+      },
+      {
+        "No ID": "E0896",
+        "Nama Karyawan": "Esa Sigit",
+        "Divisi": "Finance",
+        "Jabatan": "Senior Staff",
+        "Base": "JAKARTA",
+        "Tanggal Lahir": "1975-08-09T00:00:00.000",
+        "Usia": 50,
+        "Usia_Exact_2025": 50.4,
+        "Usia_Floor_2025": 50,
+        "Gaji": 5000000,
+        "KPI Performance": 0.73
+      },
+      {
+        "No ID": "E1175",
+        "Nama Karyawan": "Balapati Prasetya",
+        "Divisi": "IT",
+        "Jabatan": "Supervisor",
+        "Base": "BANDUNG",
+        "Tanggal Lahir": "1975-10-16T00:00:00.000",
+        "Usia": 50,
+        "Usia_Exact_2025": 50.21,
+        "Usia_Floor_2025": 50,
+        "Gaji": 7000000,
+        "KPI Performance": 0.67
+      }
+    ],
+    "Q2_retirement_2025_exact_floor_count": 7,
+    "Q3_poor_kpi_count": 32,
+    "Q3_poor_kpi_by_div": {
+      "Finance": 6,
+      "Production": 5,
+      "Marketing": 4,
+      "Data": 4,
+      "Account Manager": 3,
+      "Human Resources": 2,
+      "Procurement": 2,
+      "IT": 2,
+      "Customer Service": 2,
+      "Sales": 1,
+      "Executive": 1
+    },
+    "Q3_poor_kpi_by_jabatan": {
+      "Staff": 12,
+      "Senior Staff": 8,
+      "Supervisor": 7,
+      "Senior Manager": 2,
+      "Junior Manager": 2,
+      "General Manager": 1
+    },
+    "Q4_salary_by_position": [
+      {
+        "Jabatan": "General Manager",
+        "Jumlah_Karyawan": 11,
+        "Gaji_Per_Orang": 25000000,
+        "Total_Gaji": 275000000,
+        "Avg_KPI": 0.7754545454545454,
+        "Total_Bonus": 0,
+        "Jabatan_Level": 6,
+        "Kontribusi_Gaji_Pct": 25.8,
+        "Kontribusi_Headcount_Pct": 8.94,
+        "Kontribusi_Bonus_Pct": 0.0
+      },
+      {
+        "Jabatan": "Supervisor",
+        "Jumlah_Karyawan": 28,
+        "Gaji_Per_Orang": 7000000,
+        "Total_Gaji": 196000000,
+        "Avg_KPI": 0.7821428571428571,
+        "Total_Bonus": 49000000,
+        "Jabatan_Level": 3,
+        "Kontribusi_Gaji_Pct": 18.39,
+        "Kontribusi_Headcount_Pct": 22.76,
+        "Kontribusi_Bonus_Pct": 24.38
+      },
+      {
+        "Jabatan": "Senior Manager",
+        "Jumlah_Karyawan": 10,
+        "Gaji_Per_Orang": 18000000,
+        "Total_Gaji": 180000000,
+        "Avg_KPI": 0.8390000000000001,
+        "Total_Bonus": 108000000,
+        "Jabatan_Level": 5,
+        "Kontribusi_Gaji_Pct": 16.89,
+        "Kontribusi_Headcount_Pct": 8.13,
+        "Kontribusi_Bonus_Pct": 53.73
+      },
+      {
+        "Jabatan": "Senior Staff",
+        "Jumlah_Karyawan": 35,
+        "Gaji_Per_Orang": 5000000,
+        "Total_Gaji": 175000000,
+        "Avg_KPI": 0.798,
+        "Total_Bonus": 40000000,
+        "Jabatan_Level": 2,
+        "Kontribusi_Gaji_Pct": 16.42,
+        "Kontribusi_Headcount_Pct": 28.46,
+        "Kontribusi_Bonus_Pct": 19.9
+      },
+      {
+        "Jabatan": "Staff",
+        "Jumlah_Karyawan": 32,
+        "Gaji_Per_Orang": 4000000,
+        "Total_Gaji": 128000000,
+        "Avg_KPI": 0.75875,
+        "Total_Bonus": 4000000,
+        "Jabatan_Level": 1,
+        "Kontribusi_Gaji_Pct": 12.01,
+        "Kontribusi_Headcount_Pct": 26.02,
+        "Kontribusi_Bonus_Pct": 1.99
+      },
+      {
+        "Jabatan": "Junior Manager",
+        "Jumlah_Karyawan": 6,
+        "Gaji_Per_Orang": 12000000,
+        "Total_Gaji": 72000000,
+        "Avg_KPI": 0.7583333333333333,
+        "Total_Bonus": 0,
+        "Jabatan_Level": 4,
+        "Kontribusi_Gaji_Pct": 6.75,
+        "Kontribusi_Headcount_Pct": 4.88,
+        "Kontribusi_Bonus_Pct": 0.0
+      },
+      {
+        "Jabatan": "CEO",
+        "Jumlah_Karyawan": 1,
+        "Gaji_Per_Orang": 40000000,
+        "Total_Gaji": 40000000,
+        "Avg_KPI": 0.73,
+        "Total_Bonus": 0,
+        "Jabatan_Level": 7,
+        "Kontribusi_Gaji_Pct": 3.75,
+        "Kontribusi_Headcount_Pct": 0.81,
+        "Kontribusi_Bonus_Pct": 0.0
+      }
+    ],
+    "Q5_bonus_by_position": [
+      {
+        "Jabatan": "CEO",
+        "Gaji_Master": 40000000,
+        "Jumlah_Karyawan": 1,
+        "Eligible_Bonus_Count": 0,
+        "Total_Bonus": 0,
+        "Total_Gaji": 40000000,
+        "Bonus_Share_Pct": 0.0
+      },
+      {
+        "Jabatan": "General Manager",
+        "Gaji_Master": 25000000,
+        "Jumlah_Karyawan": 11,
+        "Eligible_Bonus_Count": 0,
+        "Total_Bonus": 0,
+        "Total_Gaji": 275000000,
+        "Bonus_Share_Pct": 0.0
+      },
+      {
+        "Jabatan": "Senior Manager",
+        "Gaji_Master": 18000000,
+        "Jumlah_Karyawan": 10,
+        "Eligible_Bonus_Count": 3,
+        "Total_Bonus": 108000000,
+        "Total_Gaji": 180000000,
+        "Bonus_Share_Pct": 53.73
+      },
+      {
+        "Jabatan": "Junior Manager",
+        "Gaji_Master": 12000000,
+        "Jumlah_Karyawan": 6,
+        "Eligible_Bonus_Count": 0,
+        "Total_Bonus": 0,
+        "Total_Gaji": 72000000,
+        "Bonus_Share_Pct": 0.0
+      },
+      {
+        "Jabatan": "Supervisor",
+        "Gaji_Master": 7000000,
+        "Jumlah_Karyawan": 28,
+        "Eligible_Bonus_Count": 7,
+        "Total_Bonus": 49000000,
+        "Total_Gaji": 196000000,
+        "Bonus_Share_Pct": 24.38
+      },
+      {
+        "Jabatan": "Senior Staff",
+        "Gaji_Master": 5000000,
+        "Jumlah_Karyawan": 35,
+        "Eligible_Bonus_Count": 8,
+        "Total_Bonus": 40000000,
+        "Total_Gaji": 175000000,
+        "Bonus_Share_Pct": 19.9
+      },
+      {
+        "Jabatan": "Staff",
+        "Gaji_Master": 4000000,
+        "Jumlah_Karyawan": 32,
+        "Eligible_Bonus_Count": 1,
+        "Total_Bonus": 4000000,
+        "Total_Gaji": 128000000,
+        "Bonus_Share_Pct": 1.99
+      }
+    ],
+    "Q6_gender_distribution": [
+      {
+        "Jenis Kelamin (Detail)": "Laki-Laki",
+        "Headcount": 67,
+        "Avg_KPI": 0.7785074626865671,
+        "Total_Gaji": 657000000,
+        "Avg_Gaji": 9805970.149253732,
+        "Total_Bonus": 149000000,
+        "Pct": 54.47
+      },
+      {
+        "Jenis Kelamin (Detail)": "Perempuan",
+        "Headcount": 56,
+        "Avg_KPI": 0.7883928571428571,
+        "Total_Gaji": 409000000,
+        "Avg_Gaji": 7303571.428571428,
+        "Total_Bonus": 52000000,
+        "Pct": 45.53
+      }
+    ],
+    "Q7_recruitment_timeline": [
+      {
+        "Tahun_Masuk": 2000,
+        "Headcount": 4,
+        "Total_Gaji": 41000000,
+        "Avg_KPI": 0.785
+      },
+      {
+        "Tahun_Masuk": 2002,
+        "Headcount": 1,
+        "Total_Gaji": 4000000,
+        "Avg_KPI": 0.7
+      },
+      {
+        "Tahun_Masuk": 2004,
+        "Headcount": 2,
+        "Total_Gaji": 9000000,
+        "Avg_KPI": 0.75
+      },
+      {
+        "Tahun_Masuk": 2005,
+        "Headcount": 1,
+        "Total_Gaji": 7000000,
+        "Avg_KPI": 0.91
+      },
+      {
+        "Tahun_Masuk": 2006,
+        "Headcount": 5,
+        "Total_Gaji": 29000000,
+        "Avg_KPI": 0.76
+      },
+      {
+        "Tahun_Masuk": 2007,
+        "Headcount": 2,
+        "Total_Gaji": 12000000,
+        "Avg_KPI": 0.755
+      },
+      {
+        "Tahun_Masuk": 2008,
+        "Headcount": 3,
+        "Total_Gaji": 22000000,
+        "Avg_KPI": 0.73
+      },
+      {
+        "Tahun_Masuk": 2009,
+        "Headcount": 1,
+        "Total_Gaji": 18000000,
+        "Avg_KPI": 1.0
+      },
+      {
+        "Tahun_Masuk": 2010,
+        "Headcount": 4,
+        "Total_Gaji": 50000000,
+        "Avg_KPI": 0.855
+      },
+      {
+        "Tahun_Masuk": 2011,
+        "Headcount": 1,
+        "Total_Gaji": 7000000,
+        "Avg_KPI": 0.95
+      },
+      {
+        "Tahun_Masuk": 2012,
+        "Headcount": 3,
+        "Total_Gaji": 24000000,
+        "Avg_KPI": 0.75
+      },
+      {
+        "Tahun_Masuk": 2013,
+        "Headcount": 2,
+        "Total_Gaji": 14000000,
+        "Avg_KPI": 0.6799999999999999
+      },
+      {
+        "Tahun_Masuk": 2014,
+        "Headcount": 4,
+        "Total_Gaji": 54000000,
+        "Avg_KPI": 0.7425
+      },
+      {
+        "Tahun_Masuk": 2015,
+        "Headcount": 2,
+        "Total_Gaji": 11000000,
+        "Avg_KPI": 0.9199999999999999
+      },
+      {
+        "Tahun_Masuk": 2016,
+        "Headcount": 13,
+        "Total_Gaji": 149000000,
+        "Avg_KPI": 0.7599999999999999
+      },
+      {
+        "Tahun_Masuk": 2017,
+        "Headcount": 13,
+        "Total_Gaji": 113000000,
+        "Avg_KPI": 0.7923076923076924
+      },
+      {
+        "Tahun_Masuk": 2018,
+        "Headcount": 17,
+        "Total_Gaji": 113000000,
+        "Avg_KPI": 0.7947058823529412
+      },
+      {
+        "Tahun_Masuk": 2019,
+        "Headcount": 12,
+        "Total_Gaji": 103000000,
+        "Avg_KPI": 0.7833333333333333
+      },
+      {
+        "Tahun_Masuk": 2020,
+        "Headcount": 6,
+        "Total_Gaji": 72000000,
+        "Avg_KPI": 0.7633333333333333
+      },
+      {
+        "Tahun_Masuk": 2021,
+        "Headcount": 5,
+        "Total_Gaji": 41000000,
+        "Avg_KPI": 0.766
+      },
+      {
+        "Tahun_Masuk": 2022,
+        "Headcount": 14,
+        "Total_Gaji": 124000000,
+        "Avg_KPI": 0.7857142857142857
+      },
+      {
+        "Tahun_Masuk": 2023,
+        "Headcount": 4,
+        "Total_Gaji": 26000000,
+        "Avg_KPI": 0.8
+      },
+      {
+        "Tahun_Masuk": 2024,
+        "Headcount": 4,
+        "Total_Gaji": 23000000,
+        "Avg_KPI": 0.7675000000000001
+      }
+    ]
+  },
+  "breakdowns": {
+    "by_division": [
+      {
+        "Divisi": "Production",
+        "Headcount": 20,
+        "Tetap": 16,
+        "Kontrak": 4,
+        "Avg_KPI": 0.7965,
+        "Med_KPI": 0.825,
+        "Poor_Count": 5,
+        "Eligible_Bonus": 3,
+        "Total_Gaji": 197000000,
+        "Avg_Gaji": 9850000.0,
+        "Total_Bonus": 19000000,
+        "Avg_Usia": 37.5,
+        "Avg_Tenure": 10.2885,
+        "Gaji_Pct": 18.48
+      },
+      {
+        "Divisi": "Finance",
+        "Headcount": 24,
+        "Tetap": 18,
+        "Kontrak": 6,
+        "Avg_KPI": 0.7775,
+        "Med_KPI": 0.77,
+        "Poor_Count": 6,
+        "Eligible_Bonus": 3,
+        "Total_Gaji": 196000000,
+        "Avg_Gaji": 8166666.6667,
+        "Total_Bonus": 46000000,
+        "Avg_Usia": 37.8333,
+        "Avg_Tenure": 10.0821,
+        "Gaji_Pct": 18.39
+      },
+      {
+        "Divisi": "Human Resources",
+        "Headcount": 15,
+        "Tetap": 8,
+        "Kontrak": 7,
+        "Avg_KPI": 0.8173,
+        "Med_KPI": 0.76,
+        "Poor_Count": 2,
+        "Eligible_Bonus": 5,
+        "Total_Gaji": 193000000,
+        "Avg_Gaji": 12866666.6667,
+        "Total_Bonus": 59000000,
+        "Avg_Usia": 37.6,
+        "Avg_Tenure": 9.8553,
+        "Gaji_Pct": 18.11
+      },
+      {
+        "Divisi": "Marketing",
+        "Headcount": 21,
+        "Tetap": 15,
+        "Kontrak": 6,
+        "Avg_KPI": 0.7943,
+        "Med_KPI": 0.78,
+        "Poor_Count": 4,
+        "Eligible_Bonus": 6,
+        "Total_Gaji": 170000000,
+        "Avg_Gaji": 8095238.0952,
+        "Total_Bonus": 65000000,
+        "Avg_Usia": 36.4762,
+        "Avg_Tenure": 7.8457,
+        "Gaji_Pct": 15.95
+      },
+      {
+        "Divisi": "Account Manager",
+        "Headcount": 14,
+        "Tetap": 9,
+        "Kontrak": 5,
+        "Avg_KPI": 0.7936,
+        "Med_KPI": 0.81,
+        "Poor_Count": 3,
+        "Eligible_Bonus": 1,
+        "Total_Gaji": 121000000,
+        "Avg_Gaji": 8642857.1429,
+        "Total_Bonus": 7000000,
+        "Avg_Usia": 36.5714,
+        "Avg_Tenure": 8.825,
+        "Gaji_Pct": 11.35
+      },
+      {
+        "Divisi": "Data",
+        "Headcount": 6,
+        "Tetap": 5,
+        "Kontrak": 1,
+        "Avg_KPI": 0.7283,
+        "Med_KPI": 0.665,
+        "Poor_Count": 4,
+        "Eligible_Bonus": 1,
+        "Total_Gaji": 50000000,
+        "Avg_Gaji": 8333333.3333,
+        "Total_Bonus": 5000000,
+        "Avg_Usia": 37.6667,
+        "Avg_Tenure": 12.6833,
+        "Gaji_Pct": 4.69
+      },
+      {
+        "Divisi": "Sales",
+        "Headcount": 7,
+        "Tetap": 3,
+        "Kontrak": 4,
+        "Avg_KPI": 0.8,
+        "Med_KPI": 0.83,
+        "Poor_Count": 1,
+        "Eligible_Bonus": 0,
+        "Total_Gaji": 47000000,
+        "Avg_Gaji": 6714285.7143,
+        "Total_Bonus": 0,
+        "Avg_Usia": 36.0,
+        "Avg_Tenure": 9.4271,
+        "Gaji_Pct": 4.41
+      },
+      {
+        "Divisi": "IT",
+        "Headcount": 6,
+        "Tetap": 6,
+        "Kontrak": 0,
+        "Avg_KPI": 0.7633,
+        "Med_KPI": 0.785,
+        "Poor_Count": 2,
+        "Eligible_Bonus": 0,
+        "Total_Gaji": 39000000,
+        "Avg_Gaji": 6500000.0,
+        "Total_Bonus": 0,
+        "Avg_Usia": 37.3333,
+        "Avg_Tenure": 7.585,
+        "Gaji_Pct": 3.66
+      },
+      {
+        "Divisi": "Procurement",
+        "Headcount": 6,
+        "Tetap": 2,
+        "Kontrak": 4,
+        "Avg_KPI": 0.7517,
+        "Med_KPI": 0.805,
+        "Poor_Count": 2,
+        "Eligible_Bonus": 0,
+        "Total_Gaji": 31000000,
+        "Avg_Gaji": 5166666.6667,
+        "Total_Bonus": 0,
+        "Avg_Usia": 34.8333,
+        "Avg_Tenure": 7.9383,
+        "Gaji_Pct": 2.91
+      },
+      {
+        "Divisi": "Executive",
+        "Headcount": 2,
+        "Tetap": 2,
+        "Kontrak": 0,
+        "Avg_KPI": 0.69,
+        "Med_KPI": 0.69,
+        "Poor_Count": 1,
+        "Eligible_Bonus": 0,
+        "Total_Gaji": 12000000,
+        "Avg_Gaji": 6000000.0,
+        "Total_Bonus": 0,
+        "Avg_Usia": 43.5,
+        "Avg_Tenure": 18.39,
+        "Gaji_Pct": 1.13
+      },
+      {
+        "Divisi": "Customer Service",
+        "Headcount": 2,
+        "Tetap": 1,
+        "Kontrak": 1,
+        "Avg_KPI": 0.615,
+        "Med_KPI": 0.615,
+        "Poor_Count": 2,
+        "Eligible_Bonus": 0,
+        "Total_Gaji": 10000000,
+        "Avg_Gaji": 5000000.0,
+        "Total_Bonus": 0,
+        "Avg_Usia": 30.5,
+        "Avg_Tenure": 4.13,
+        "Gaji_Pct": 0.94
+      }
+    ],
+    "by_base": [
+      {
+        "Base": "JAKARTA",
+        "Headcount": 109,
+        "Tetap": 75,
+        "Kontrak": 34,
+        "Avg_KPI": 0.7865,
+        "Total_Gaji": 947000000,
+        "Total_Bonus": 194000000,
+        "Headcount_Pct": 88.62
+      },
+      {
+        "Base": "BANDUNG",
+        "Headcount": 4,
+        "Tetap": 3,
+        "Kontrak": 1,
+        "Avg_KPI": 0.7575,
+        "Total_Gaji": 33000000,
+        "Total_Bonus": 7000000,
+        "Headcount_Pct": 3.25
+      },
+      {
+        "Base": "MEDAN",
+        "Headcount": 4,
+        "Tetap": 4,
+        "Kontrak": 0,
+        "Avg_KPI": 0.82,
+        "Total_Gaji": 47000000,
+        "Total_Bonus": 0,
+        "Headcount_Pct": 3.25
+      },
+      {
+        "Base": "SURABAYA",
+        "Headcount": 3,
+        "Tetap": 3,
+        "Kontrak": 0,
+        "Avg_KPI": 0.66,
+        "Total_Gaji": 18000000,
+        "Total_Bonus": 0,
+        "Headcount_Pct": 2.44
+      },
+      {
+        "Base": "MALANG",
+        "Headcount": 2,
+        "Tetap": 0,
+        "Kontrak": 2,
+        "Avg_KPI": 0.765,
+        "Total_Gaji": 14000000,
+        "Total_Bonus": 0,
+        "Headcount_Pct": 1.63
+      },
+      {
+        "Base": "DENPASAR",
+        "Headcount": 1,
+        "Tetap": 0,
+        "Kontrak": 1,
+        "Avg_KPI": 0.76,
+        "Total_Gaji": 7000000,
+        "Total_Bonus": 0,
+        "Headcount_Pct": 0.81
+      }
+    ],
+    "by_status": [
+      {
+        "Tipe Karyawan": "Karyawan Tetap",
+        "Headcount": 85,
+        "Avg_KPI": 0.7975,
+        "Med_KPI": 0.81,
+        "Poor_Count": 20,
+        "Eligible_Bonus": 16,
+        "Total_Gaji": 698000000,
+        "Avg_Gaji": 8211764.7059,
+        "Total_Bonus": 184000000,
+        "Avg_Usia": 37.5882,
+        "Avg_Tenure": 9.8065
+      },
+      {
+        "Tipe Karyawan": "Kontrak",
+        "Headcount": 38,
+        "Avg_KPI": 0.7505,
+        "Med_KPI": 0.745,
+        "Poor_Count": 12,
+        "Eligible_Bonus": 3,
+        "Total_Gaji": 368000000,
+        "Avg_Gaji": 9684210.5263,
+        "Total_Bonus": 17000000,
+        "Avg_Usia": 35.8947,
+        "Avg_Tenure": 8.7
+      }
+    ],
+    "by_kpi_category": [
+      {
+        "KPI_Category": "Excellent (>90%)",
+        "Headcount": 19,
+        "Total_Gaji": 147000000,
+        "Total_Bonus": 201000000,
+        "Avg_Gaji": 7736842.1053,
+        "Pct": 15.45
+      },
+      {
+        "KPI_Category": "Fair (70%-80%)",
+        "Headcount": 36,
+        "Total_Gaji": 368000000,
+        "Total_Bonus": 0,
+        "Avg_Gaji": 10222222.2222,
+        "Pct": 29.27
+      },
+      {
+        "KPI_Category": "Good (>80%-90%)",
+        "Headcount": 36,
+        "Total_Gaji": 329000000,
+        "Total_Bonus": 0,
+        "Avg_Gaji": 9138888.8889,
+        "Pct": 29.27
+      },
+      {
+        "KPI_Category": "Poor (<70%)",
+        "Headcount": 32,
+        "Total_Gaji": 222000000,
+        "Total_Bonus": 0,
+        "Avg_Gaji": 6937500.0,
+        "Pct": 26.02
+      }
+    ],
+    "retirement_forecast_2025_2030": [
+      {
+        "Tahun_Capai_Usia_50": 2020,
+        "Headcount": 1,
+        "Total_Gaji": 7000000,
+        "Divisi_List": "Marketing"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2021,
+        "Headcount": 2,
+        "Total_Gaji": 10000000,
+        "Divisi_List": "Finance, Production"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2023,
+        "Headcount": 1,
+        "Total_Gaji": 7000000,
+        "Divisi_List": "Account Manager"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2025,
+        "Headcount": 3,
+        "Total_Gaji": 37000000,
+        "Divisi_List": "Finance, IT, Production"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2026,
+        "Headcount": 1,
+        "Total_Gaji": 4000000,
+        "Divisi_List": "Finance"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2027,
+        "Headcount": 1,
+        "Total_Gaji": 4000000,
+        "Divisi_List": "Finance"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2028,
+        "Headcount": 2,
+        "Total_Gaji": 32000000,
+        "Divisi_List": "Executive, Finance"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2029,
+        "Headcount": 5,
+        "Total_Gaji": 27000000,
+        "Divisi_List": "Finance, Human Resources, Marketing, Sales"
+      },
+      {
+        "Tahun_Capai_Usia_50": 2030,
+        "Headcount": 2,
+        "Total_Gaji": 47000000,
+        "Divisi_List": "Human Resources, Production"
+      }
+    ]
+  },
+  "statistical_tests": {
+    "spearman_kpi_vs_gaji": {
+      "rho": 0.0821,
+      "p": 0.3666
+    },
+    "spearman_kpi_vs_usia": {
+      "rho": 0.0586,
+      "p": 0.5194
+    },
+    "spearman_kpi_vs_tenure": {
+      "rho": -0.0094,
+      "p": 0.9176
+    },
+    "spearman_usia_vs_gaji": {
+      "rho": 0.1915,
+      "p": 0.0338
+    },
+    "spearman_tenure_vs_gaji": {
+      "rho": 0.0559,
+      "p": 0.5389
+    },
+    "spearman_level_vs_kpi": {
+      "rho": 0.0821,
+      "p": 0.3666
+    },
+    "mannwhitney_status_kpi": {
+      "U": 2007.5,
+      "p": 0.0318
+    },
+    "mannwhitney_status_gaji": {
+      "U": 1748.0,
+      "p": 0.4559
+    },
+    "mannwhitney_gender_kpi": {
+      "U": 1792.0,
+      "p": 0.6714
+    },
+    "mannwhitney_gender_gaji": {
+      "U": 1924.0,
+      "p": 0.8041
+    },
+    "kruskal_divisi_kpi": {
+      "H": 9.7331,
+      "p": 0.4642
+    },
+    "kruskal_divisi_gaji": {
+      "H": 7.5141,
+      "p": 0.6762
+    },
+    "kruskal_jabatan_kpi": {
+      "H": 4.3486,
+      "p": 0.5004
+    },
+    "chi2_gender_vs_status": {
+      "chi2": 0.0061,
+      "p": 0.9378
+    }
+  },
+  "pivot_reconciliation": {
+    "q1_tetap_jakarta_row6": "75",
+    "q1_tetap_grand_total_row9": "85",
+    "overall_kpi_row15": {
+      "Sum_Gaji": "1066000000",
+      "Avg_KPI": "0.78300813008130055",
+      "Count_No_ID": "123"
+    },
+    "q2_retirement_grand_total_row19": "7",
+    "q3_poor_kpi_grand_total_row66": "32",
+    "q5_bonus_grand_total_row105": "201000000"
+  }
+}
